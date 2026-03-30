@@ -1,0 +1,90 @@
+{
+  "storeName": "My Store",
+  "maintenanceMode": false,
+  "defaultCurrency": "EGP",
+  "enableDesktopNotifications": true,
+  "enableSound": true,
+  "adminEmail": "",
+  "paymentGateway": "manual",
+  "paymentTestMode": true,
+  "webhookUrl": "",
+  "shippingFee": 40,
+  "freeShippingThreshold": 500,
+  "taxRate": 14,
+  "autoConfirmHours": 24,
+  "allowGuestCheckout": false,
+  "apiKey": "",
+  "adminWhatsAppNumber": "",
+  "marketplaceCategories": [
+    "pedodontics",
+    "orthodontics",
+    "endodontics",
+    "scrubs&coats",
+    "prothodontics",
+    "operative",
+    "periodontics",
+    "surgery"
+  ],
+  "marketplaceTaxonomy": [
+    {
+      "name": "pedodontics",
+      "subcategories": []
+    },
+    {
+      "name": "orthodontics",
+      "subcategories": []
+    },
+    {
+      "name": "endodontics",
+      "subcategories": []
+    },
+    {
+      "name": "scrubs&coats",
+      "subcategories": []
+    },
+    {
+      "name": "prothodontics",
+      "subcategories": []
+    },
+    {
+      "name": "operative",
+      "subcategories": [
+        "composite",
+        "acid etch"
+      ]
+    },
+    {
+      "name": "periodontics",
+      "subcategories": [
+        "scalers"
+      ]
+    },
+    {
+      "name": "surgery",
+      "subcategories": [
+        "forceps",
+        "elevators"
+      ]
+    }
+  ],
+  "marketplaceBanners": [
+    {
+      "title": "",
+      "imageUrl": "/uploads/1771697234798-uyyxbeo.jfif",
+      "linkUrl": "",
+      "position": "top",
+      "enabled": true,
+      "id": "1771697236624",
+      "order": 0
+    },
+    {
+      "title": "j",
+      "imageUrl": "/uploads/1771701811626-fleodb3.jfif",
+      "linkUrl": "www.amazon.com",
+      "position": "bottom",
+      "enabled": true,
+      "id": "1771701864189",
+      "order": 1
+    }
+  ]
+}
